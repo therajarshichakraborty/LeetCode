@@ -1,0 +1,54 @@
+Placement Prep Dashboard  |  All DSA topics,,,,,,,,,,,,,,
+,Total Problems,,Done,,,,In Progress (Attempted + Unclear + Revision),,,,,Overall % Done,,
+,780,,0,,,,0,,,,,0.0%,,
+,,,,,,,,,,,,,,
+#,Sheet,Algorithm,Suggested Phase,Total,Easy,Medium,Hard,Done,Attempted,Logic Unclear,Need Revision,Not Started,Marked Revise,% Done
+1,Placement Prep,Two Pointers,1 Foundations,28,15,12,1,0,0,0,0,28,0,0.0%
+2,Placement Prep,Sliding Window,1 Foundations,26,4,19,3,0,0,0,0,26,0,0.0%
+3,Placement Prep,Binary Search,1 Foundations,26,8,14,4,0,0,0,0,26,0,0.0%
+4,Placement Prep,Prefix Sum & Difference Array,1 Foundations,21,7,13,1,0,0,0,0,21,0,0.0%
+5,Placement Prep,Kadane & Array Techniques,1 Foundations,24,6,17,1,0,0,0,0,24,0,0.0%
+6,Placement Prep,Sorting & Cyclic Sort,1 Foundations,22,8,11,3,0,0,0,0,22,0,0.0%
+7,Placement Prep,Hashing,1 Foundations,25,11,11,3,0,0,0,0,25,0,0.0%
+8,Placement Prep,Stack & Monotonic Stack / Queue,2 Core DS,28,6,16,6,0,0,0,0,28,0,0.0%
+9,Placement Prep,Linked List In-place Manipulation,2 Core DS,22,5,15,2,0,0,0,0,22,0,0.0%
+10,Placement Prep,Recursion & Backtracking,2 Core DS,27,2,19,6,0,0,0,0,27,0,0.0%
+11,Placement Prep,Greedy,3 Graphs & Problem Solving,26,6,17,3,0,0,0,0,26,0,0.0%
+12,Placement Prep,Divide & Conquer,3 Graphs & Problem Solving,14,1,10,3,0,0,0,0,14,0,0.0%
+13,Placement Prep,Tree Traversal (DFS / BFS / BST),2 Core DS,29,11,15,3,0,0,0,0,29,0,0.0%
+14,Placement Prep,String Algorithms,3 Graphs & Problem Solving,17,4,9,4,0,0,0,0,17,0,0.0%
+15,Placement Prep,Bit Manipulation,3 Graphs & Problem Solving,24,11,11,2,0,0,0,0,24,0,0.0%
+16,Placement Prep,Math & Number Theory,3 Graphs & Problem Solving,23,10,11,2,0,0,0,0,23,0,0.0%
+17,Placement Prep,Advanced DS (Trie / DSU / Segment Tree / BIT),5 Advanced / Edge,24,1,14,9,0,0,0,0,24,0,0.0%
+18,Advanced Topics,Graph: Grid Traversal (DFS / BFS),3 Graphs & Problem Solving,17,2,14,1,0,0,0,0,17,0,0.0%
+19,Advanced Topics,Graph: BFS / DFS on Adjacency List,3 Graphs & Problem Solving,17,3,11,3,0,0,0,0,17,0,0.0%
+20,Advanced Topics,Graph: Topological Sort & Cycle Detection,3 Graphs & Problem Solving,14,0,8,6,0,0,0,0,14,0,0.0%
+21,Advanced Topics,Graph: Shortest Path (Dijkstra / Bellman-Ford / Floyd / 0-1 BFS),3 Graphs & Problem Solving,16,0,8,8,0,0,0,0,16,0,0.0%
+22,Advanced Topics,Graph: Union Find & MST,3 Graphs & Problem Solving,14,0,6,8,0,0,0,0,14,0,0.0%
+23,Advanced Topics,Graph: Advanced (Tarjan / Euler / LCA / Binary Lifting),5 Advanced / Edge,9,0,0,9,0,0,0,0,9,0,0.0%
+24,Advanced Topics,Heap / Priority Queue,2 Core DS,28,4,14,10,0,0,0,0,28,0,0.0%
+25,Advanced Topics,DP: 1D Linear & State Machine,4 Dynamic Programming,29,3,18,8,0,0,0,0,29,0,0.0%
+26,Advanced Topics,"DP: Knapsack (0/1, Unbounded, Subset Sum)",4 Dynamic Programming,14,0,10,4,0,0,0,0,14,0,0.0%
+27,Advanced Topics,DP: Grid / 2D,4 Dynamic Programming,17,1,9,7,0,0,0,0,17,0,0.0%
+28,Advanced Topics,DP: Strings (LCS / Edit Distance / Palindromes),4 Dynamic Programming,17,0,8,9,0,0,0,0,17,0,0.0%
+29,Advanced Topics,DP: Longest Increasing Subsequence,4 Dynamic Programming,13,0,8,5,0,0,0,0,13,0,0.0%
+30,Advanced Topics,DP: Interval / Partition (MCM),4 Dynamic Programming,14,0,5,9,0,0,0,0,14,0,0.0%
+31,Advanced Topics,DP: Trees,4 Dynamic Programming,10,0,7,3,0,0,0,0,10,0,0.0%
+32,Advanced Topics,DP: Bitmask & Digit,5 Advanced / Edge,15,0,3,12,0,0,0,0,15,0,0.0%
+33,Advanced Topics,DP: Counting & Probability,5 Advanced / Edge,14,0,6,8,0,0,0,0,14,0,0.0%
+34,Advanced Topics,Game Theory,5 Advanced / Edge,14,2,7,5,0,0,0,0,14,0,0.0%
+35,Advanced Topics,Line Sweep & Advanced Intervals,5 Advanced / Edge,12,1,6,5,0,0,0,0,12,0,0.0%
+36,Advanced Topics,Geometry,5 Advanced / Edge,20,6,10,4,0,0,0,0,20,0,0.0%
+37,Advanced Topics,"Math II: Combinatorics, Randomized & Number Theory",5 Advanced / Edge,25,7,13,5,0,0,0,0,25,0,0.0%
+38,Advanced Topics,Matrix & Simulation,3 Graphs & Problem Solving,22,10,11,1,0,0,0,0,22,0,0.0%
+39,Advanced Topics,Design (OOD Data Structures),3 Graphs & Problem Solving,23,2,18,3,0,0,0,0,23,0,0.0%
+,,Subtotal: Placement Prep,,406,116,234,56,0,0,0,0,406,0,0.0%
+,,Subtotal: Advanced Topics,,374,41,200,133,0,0,0,0,374,0,0.0%
+,,GRAND TOTAL,,780,157,434,189,0,0,0,0,780,0,0.0%
+,,,,,,,,,,,,,,
+,Notes,,,,,,,,,,,,,
+,All counts and progress are formulas reading the 'Placement Prep' and 'Advanced Topics' sheets. Update Status there and this page refreshes.,,,,,,,,,,,,,
+,"Every link is a free (non-premium) LeetCode problem. No problem appears twice across the workbook. Inside each sub-pattern problems go Easy, Medium, Hard.",,,,,,,,,,,,,
+,"Suggested Phase is a study order: finish Phase 1 and 2 fully, then Phase 3 and 4. Phase 5 is for top product companies and contests.",,,,,,,,,,,,,
+,"For each topic: read its row in 'Pattern Cheat Sheet', solve the anchor problems, then the rest. If you can't find the approach in 25 to 30 minutes, mark 'Logic Unclear', study the solution, and redo it 3 days later.",,,,,,,,,,,,,
+,Use 'Need Revision' for problems you solved but would not solve again quickly. Clear the revision list every weekend.,,,,,,,,,,,,,
