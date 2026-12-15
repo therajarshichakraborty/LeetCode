@@ -136,6 +136,7 @@ Example:
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/therajarshichakraborty/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/therajarshichakraborty/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/therajarshichakraborty/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/therajarshichakraborty/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/therajarshichakraborty/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/therajarshichakraborty/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/therajarshichakraborty/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -161,6 +162,7 @@ Example:
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/therajarshichakraborty/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/therajarshichakraborty/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/therajarshichakraborty/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/therajarshichakraborty/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/therajarshichakraborty/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -232,6 +234,7 @@ Example:
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/therajarshichakraborty/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/therajarshichakraborty/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1882-process-tasks-using-servers](https://github.com/therajarshichakraborty/LeetCode/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/therajarshichakraborty/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/therajarshichakraborty/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/therajarshichakraborty/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/therajarshichakraborty/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -288,6 +291,7 @@ Example:
 | [1267-count-servers-that-communicate](https://github.com/therajarshichakraborty/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/therajarshichakraborty/LeetCode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/therajarshichakraborty/LeetCode/tree/master/1572-matrix-diagonal-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/therajarshichakraborty/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/therajarshichakraborty/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/therajarshichakraborty/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/therajarshichakraborty/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
